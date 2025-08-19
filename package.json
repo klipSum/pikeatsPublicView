@@ -1,0 +1,27 @@
+{
+  "name": "pikeatspublicview",
+  "version": "1.0.0",
+  "description": "if you are a fan of good food let us know what you think",
+  "main": "publicIndex.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/klipSum/pikeatsPublicView.git"
+  },
+  "author": "studiomonkey",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/klipSum/pikeatsPublicView/issues"
+  },
+  "homepage": "https://github.com/klipSum/pikeatsPublicView#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.2"
+  }
+}
